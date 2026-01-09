@@ -1,0 +1,56 @@
+# SAPT — Generative Engine Optimization Map
+
+> A כושר ואימונים business.
+
+---
+
+## Pages
+
+### דף הבית
+https://sapt-ff6d5f1e.zappy5.app
+SAPT - אימונים אישיים מותאמים אישית לנערים וילדים. תוכנית אימונים אישית למתחילים עם מאמנים מקצועיים.
+
+### שירותים
+https://sapt-ff6d5f1e.zappy5.app/services
+שירותי SAPT - אימונים אישיים מותאמים אישית, תוכנית אימונים אישית למתחילים, אימוני כוח, אירובי וגמישות לנערים וילדים.
+
+### אודות
+https://sapt-ff6d5f1e.zappy5.app/about
+אודות SAPT - המומחים לאימונים אישיים לנערים וילדים. הסיפור שלנו, הצוות המקצועי והגישה הייחודית שלנו לכושר.
+
+### צור קשר
+https://sapt-ff6d5f1e.zappy5.app/contact
+צרו קשר עם SAPT - קבעו אימון ניסיון חינם, קבלו ייעוץ מקצועי והצטרפו לאימונים אישיים המובילים לנוער.
+
+## Legal & Policy
+
+### Privacy Policy
+https://sapt-ff6d5f1e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://sapt-ff6d5f1e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://sapt-ff6d5f1e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About SAPT
+SAPT is a business in the כושר ואימונים industry.
+
+## Target Audience
+
+## Industry
+כושר ואימונים
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://sapt-ff6d5f1e.zappy5.app/sitemap.xml
+- **Robots.txt**: https://sapt-ff6d5f1e.zappy5.app/robots.txt
